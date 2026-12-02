@@ -1,0 +1,13 @@
+melhor estestrutura pra pesquisa o(1) no entanto se vc quiser aplicar operacoes de ordenacao n sera util, a funcao de hash pode dar colisoes e tem 3 formas de resolver por encademado rehash area de reserva, se eu quiser apenas pesquisar taca lhe hash
+
+se vc tem uma tabela pequena vc economiza espaco mas aumenta colisao afetando a eficiencia de pesquisa
+se vc tem uma tabela maior vc gasta mais espaco mas reduz colisao mantendo a eficiencia de pesquisa
+
+1-rehash; quando der colisao da um ++ na posicao se tiver gente nao insere, mesma coisa pra pesquisa, pode estourar a hash
+
+
+2-area de reserva: vc vai separar uma area da hash pra tratar colisoes, problema: precisa de espaco extra, pode acabar a area de reserva, e tem opcoes melhores como encadeamento que n tem esses tipos de problemas 
+
+3-encadeamento: vai inserindo de forma flexivel
+
+fator de carga: total de elemetnos inseridos pelop tamanho do array vai dar um numero que geralmente tratam como menor que 0,75 ta suave mas a partir que eh maior ou igual a isso da um realloc 

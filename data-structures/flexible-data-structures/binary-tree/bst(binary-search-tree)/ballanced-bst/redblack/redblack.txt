@@ -1,0 +1,28 @@
+//recoloring==2-3-4's fragmentation
+
+1-root always black
+
+2-there musnt be 2 red nodes in a row. 
+
+3-every inserted node starts as red
+
+3.1- TRIPLE RED==FULL 2-3-4 NODE --> VAI TER 2 VERMELHO SAEGUIDO NA 2 3 4 FARIA A FRAGMENTACAO SO QUE NA AVL AGNT RECOLORE
+
+preferable when majorly doing insertions since it does
+
+alguns casoss na redblack de insercao onde vc vai apenas vai fazer a recolocaracao dela ou seja n vai ter rotacao, ou seja isso faz com que a altura dela seje levemente maior que a altura da avl oq torna ela melhor em casos de muitas insercoes mesmo pq tem menos ROTACOes, independente de ter uma altura maior. mas um pouquinho pior pra pra pesquisa pq a altura eh um pouco maior. avl -> melhor pra pesquisa redblack->melhor pra inserir
+
+4-black height -> null pointers are viewed as sentinels node wich are black, a quantidade de no pretos de um no ate sua folha deve ser igual entre sua sub arvore esquerda e direita 
+
+5-toda folha eh preta
+
+if a node is red its sons are black
+
+
+a propriedade da altura preta DE O NUMERO DE NOS PRETOS ENTRE A SUBARVORES ESQUERDAS E DIREITOS SEREM IGUAIS eh oq me garante o balanceamento da redblack
+quando agnt tem 2 no vermelho agnt tem que recolorir a arvore pra garantir o balanceamento, BALANCEAMENTO POR COR QUE RESULTA NA ALTURA PRETA
+.QUANDO TEM 2 NOS VERMELHO SEGUIDO TEM Q RECOLORIR PRA MANTER A PROPRIEDA DA REDBLACK AI TEM 2 CASOS:
+	PRIMEIRO: OLHA PRO TIO SE FOR VERMELHO PINTA ELE O PAI DE PRETO E O AVO DE VERMELHO
+	SEGUNDO: SE O TIO EH PRETO AGNT REALIZA ROTACAO E ROTA O VO.TEM QUE REPINTAR E ROTACIONAR OU VICE VERSA DEPENDE DA IMPLEMENTACAO .REPINTA DE UMA FORMA QUE SATISFACA A ALTURA PRETA E DPS ROTACIONA. COMO AGNT ROTACIONA OQ VAI DITAR SE EH UMA ROTACAO DUPLA OU SIMPLES EH SE O ELEMENTO TA NA ESQUERDA OU DIREITA
+
+
