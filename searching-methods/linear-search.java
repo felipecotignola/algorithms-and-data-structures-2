@@ -1,8 +1,9 @@
-int answ;
-for(int i=0;i<n;i++){
+
+public int linearSearch(int[] arr,int target,int n){
+	for(int i=0;i<n;i++){
 		if(array[i]==target){
-			answ=i;
-			i=n;
-			return answ;
+			return i;
 		}
 	}
+	return -1;
+}
