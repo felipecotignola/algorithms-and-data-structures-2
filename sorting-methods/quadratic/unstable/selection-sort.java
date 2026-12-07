@@ -1,11 +1,15 @@
-for(int i=0;i<n-1;i++){
-  smallest=i;
-  for(int j=i+1;j<n;j++){
-    if(array[j]<array[smallest]){
-      smallest=j;
-    }
-  }
-  swap(array,i,smallest);
+void selectionSort(int[] arr){
+	for(int i=0;i<arr.length-1;i++){
+		int min=i;
+		for(int j=i+1;j<arr.length;j++){
+			if(arr[j]<arr[min]){
+				min=j;
+			}
+		}
+		int tmp=arr[i];
+		arr[i]=arr[min];
+		arr[min]=i;
+	}
 }
 
 /*
