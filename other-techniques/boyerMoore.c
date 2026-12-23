@@ -13,5 +13,5 @@ int majorityElement(int* nums, int numsSize) {
            n++;
        }
     }
-    return n>numsSize/2? n : -1;
+    return n>numsSize/2? candidate : -1;
 }
